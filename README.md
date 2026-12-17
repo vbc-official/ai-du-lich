@@ -1,6 +1,6 @@
-# AI Du Lịch (`AI-34`)
+# AI Du Lịch
 
-> **Lập lịch trình và dự toán chi phí chuyến đi.** — Dành cho **Khách du lịch** | Phân nhóm: **Việt Nam** | Danh mục: `Lifestyle, Made for Vietnam`
+> **Lập lịch trình và dự toán chi phí chuyến đi.** - Dành cho **Khách du lịch** | Phân nhóm: **Việt Nam** | Danh mục: `Lifestyle, Made for Vietnam`
 
 Lập lịch trình và dự toán chi phí chuyến đi.
 
@@ -15,16 +15,16 @@ Lập lịch trình và dự toán chi phí chuyến đi.
 
 ## Quy trình thực hiện (Workflow)
 
-1. Vé di chuyển khứ hồi (máy bay/tàu/xe) + di chuyển nội vùng (thuê xe máy/ô tô/taxi).
-2. Lưu trú (số đêm × số phòng × đơn giá).
-3. Ăn uống (bữa chính + ăn sáng/ăn vặt/cà phê).
-4. Vé tham quan / Trải nghiệm / Tour trong ngày.
-5. **Quỹ dự phòng phát sinh (+10%)** tính trên tổng 4 khoản trên để xử lý chi phí đột xuất.
+1. Gom Cụm Tuyến Địa lý & Phân bổ Khung giờ
+2. Thiết kế Phương án Dự phòng Thời tiết & Lưu ý Thực địa
+3. Gợi ý Đặc sản Bản địa & Điểm Check-in Hợp lý
+4. Lập Bảng Dự toán Chi phí & Checklist Hành lý
+5. Nguyên tắc Điều chỉnh Nhịp độ Theo Đối tượng Đoàn
 
 ## Tài liệu bên trong
 
-- [skills/ai-du-lich/SKILL.md](./skills/ai-du-lich/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-du-lich/references/templates.md](./skills/ai-du-lich/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-du-lich/SKILL.md](./skills/ai-du-lich/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-du-lich/references/templates.md](./skills/ai-du-lich/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -46,5 +46,5 @@ Chép thư mục `skills/ai-du-lich/` vào thư mục skills tương ứng (`~/.
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

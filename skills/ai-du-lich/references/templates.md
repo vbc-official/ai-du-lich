@@ -1,13 +1,13 @@
-# Tài liệu mẫu: AI Du Lịch (AI-34)
+# Tài liệu mẫu: AI Du Lịch
 
-## Mẫu 1: Khung Lịch trình Theo Cụm tuyến (Sáng – Trưa – Chiều – Tối)
+## Mẫu 1: Khung Lịch trình Theo Cụm tuyến (Sáng - Trưa - Chiều - Tối)
 
 ```markdown
 ### Ngày [X]: Cụm tuyến [Tên khu vực / Trục đường]
-- **Sáng (07:30 – 11:30):** [Điểm 1] -> [Điểm 2] (Thời gian di chuyển: ~... phút).
-- **Trưa (11:30 – 14:00):** Ăn đặc sản [Tên món] tại khu vực [Tên đường/chợ] + nghỉ ngơi.
-- **Chiều (14:00 – 17:30):** [Điểm 3 - Trong nhà/Ít nắng] -> [Điểm 4 - Ngắm hoàng hôn].
-- **Tối (18:00 – 21:30):** Ăn tối [Tên món] -> Dạo [Chợ đêm/Phố đi bộ].
+- **Sáng (07:30 - 11:30):** [Điểm 1] -> [Điểm 2] (Thời gian di chuyển: ~... phút).
+- **Trưa (11:30 - 14:00):** Ăn đặc sản [Tên món] tại khu vực [Tên đường/chợ] + nghỉ ngơi.
+- **Chiều (14:00 - 17:30):** [Điểm 3 - Trong nhà/Ít nắng] -> [Điểm 4 - Ngắm hoàng hôn].
+- **Tối (18:00 - 21:30):** Ăn tối [Tên món] -> Dạo [Chợ đêm/Phố đi bộ].
 - **Phương án dự phòng thời tiết (nếu mưa/nắng gắt):** Thay hoạt động ngoài trời bằng [Bảo tàng / Quán cà phê workshop / Tắm khoáng / Trung tâm ẩm thực].
 ```
 
@@ -39,13 +39,13 @@
 **Giả định:** Bay từ TP.HCM, ở khách sạn 3 sao khu Dương Đông, thuê 2 xe máy (150.000đ/xe/ngày).
 
 ### Ngày 1: Cụm Trung tâm & Hoàng hôn Bờ Tây
-- **Sáng (08:30 – 11:30):** Hạ cánh sân bay Phú Quốc, nhận phòng/gửi hành lý tại Dương Đông, ghé **Chùa Hộ Quốc** hoặc **Vườn tiêu Khu Tượng** (di chuyển ~25 phút).
-- **Trưa (11:45 – 14:00):** Ăn **Bún quậy Kiến Xây** hoặc **Gỏi cá trích** tại trung tâm Dương Đông; nhận phòng nghỉ trưa.
-- **Chiều (15:00 – 17:45):** Tắm biển **Bãi Trường**, uống cà phê ngắm hoàng hôn tại **Sunset Sanato / OCSEN Beach Bar**.
-- **Tối (18:30 – 21:30):** Ăn hải sản tại **Làng chài Hàm Ninh** (hoặc khu Chợ đêm Phú Quốc) → dạo phố đi bộ.
+- **Sáng (08:30 - 11:30):** Hạ cánh sân bay Phú Quốc, nhận phòng/gửi hành lý tại Dương Đông, ghé **Chùa Hộ Quốc** hoặc **Vườn tiêu Khu Tượng** (di chuyển ~25 phút).
+- **Trưa (11:45 - 14:00):** Ăn **Bún quậy Kiến Xây** hoặc **Gỏi cá trích** tại trung tâm Dương Đông; nhận phòng nghỉ trưa.
+- **Chiều (15:00 - 17:45):** Tắm biển **Bãi Trường**, uống cà phê ngắm hoàng hôn tại **Sunset Sanato / OCSEN Beach Bar**.
+- **Tối (18:30 - 21:30):** Ăn hải sản tại **Làng chài Hàm Ninh** (hoặc khu Chợ đêm Phú Quốc) → dạo phố đi bộ.
 - **Dự phòng mưa:** Thay Bãi Trường bằng **Bảo tàng Cội Nguồn** + trải nghiệm spa/massage chân tại Dương Đông.
 
-### Dự toán Chi phí Tham khảo (4 người — 3N2Đ)
+### Dự toán Chi phí Tham khảo (4 người - 3N2Đ)
 | Hạng mục | Diễn giải | 1 người (VNĐ) | Đoàn 4 người (VNĐ) |
 |---|---|---:|---:|
 | 1. Di chuyển | Vé máy bay khứ hồi (~2.400k) + thuê 2 xe máy 3 ngày (900k) + xăng/taxi sân bay | 2.750.000 | 11.000.000 |
@@ -57,5 +57,5 @@
 
 ### Checklist Hành lý Gọn nhẹ (Biển đảo)
 - **Giấy tờ:** CCCD/Hộ chiếu bản gốc, bằng lái xe A1 (nếu thuê xe máy), mã đặt vé máy bay/khách sạn.
-- **Trang phục:** 3–4 bộ đồ thoáng mát, 1–2 bộ đồ bơi, kính râm, mũ rộng vành, dép kẹp đi biển + 1 đôi giày thể thao nhẹ.
+- **Trang phục:** 3-4 bộ đồ thoáng mát, 1-2 bộ đồ bơi, kính râm, mũ rộng vành, dép kẹp đi biển + 1 đôi giày thể thao nhẹ.
 - **Cá nhân & Y tế:** Kem chống nắng SPF 50+, thuốc say tàu xe/say sóng (nếu đi cano), băng cá nhân, túi chống nước điện thoại.
