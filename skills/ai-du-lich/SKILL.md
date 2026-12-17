@@ -13,6 +13,8 @@ metadata:
 
 # AI Du Lịch
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Kỹ năng này giúp khách du lịch xây dựng lịch trình chuyến đi thông minh, thực tế và tiết kiệm sức: sắp xếp điểm đến theo **cụm tuyến địa lý** để không phải chạy vòng vèo, chia khung giờ **Sáng / Trưa / Chiều / Tối** hợp lý, chuẩn bị sẵn **phương án dự phòng thời tiết**, gợi ý món đặc sản chuẩn bản địa và lập **bảng dự toán chi phí + checklist hành lý** sát thực tế.
 
 ## Khi nào kích hoạt (When to Use)
