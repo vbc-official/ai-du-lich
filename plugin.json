@@ -1,0 +1,18 @@
+{
+  "name": "ai-du-lich",
+  "displayName": "AI Du Lịch (AI-34) — Lập lịch trình và dự toán chi phí chuyến đi",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-du-lich",
+  "homepage": "https://github.com/vbc-official/ai-du-lich",
+  "description": "Lập lịch trình và dự toán chi phí chuyến đi. Dành cho Khách du lịch.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Khi người dùng chuẩn bị đi du lịch tự túc (nội địa Việt Nam hoặc quốc tế) và cần lịch trình chi tiết theo số ngày có sẵn",
+    "Khi đi theo nhóm gia đình có trẻ nhỏ/người lớn tuổi, nhóm bạn trẻ thích check-in/ẩm thực, hoặc cặp đôi cần nhịp độ thư giãn thay vì \"chạy sô\"",
+    "Khi cần ước tính ngân sách tổng thể (vé máy bay/xe, lưu trú, ăn uống, vé tham quan, di chuyển nội vùng) để chốt kinh phí trước khi đặt dịch vụ"
+  ]
+}
