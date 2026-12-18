@@ -1,20 +1,20 @@
 # AI Du Lịch
 
-> **EN:** Plan travel itineraries and trip cost budgets | **VI:** Lập lịch trình và dự toán chi phí chuyến đi
-> **Target Users / Đối tượng:** Travelers / Khách du lịch | **Group:** Việt Nam | **Categories:** `Lifestyle, Made for Vietnam`
+> **Mô tả:** Lập lịch trình và dự toán chi phí chuyến đi
+> **Đối tượng:** Khách du lịch | **Nhóm:** Việt Nam | **Danh mục:** `Lifestyle, Made for Vietnam`
 
-Plan travel itineraries and trip cost budgets. Lập lịch trình và dự toán chi phí chuyến đi.
+Lập lịch trình và dự toán chi phí chuyến đi.
 
 ---
 
-## When to Use / Khi nào sử dụng
+## Khi nào sử dụng
 
 - Khi người dùng chuẩn bị đi du lịch tự túc (nội địa Việt Nam hoặc quốc tế) và cần lịch trình chi tiết theo số ngày có sẵn.
 - Khi đi theo nhóm gia đình có trẻ nhỏ/người lớn tuổi, nhóm bạn trẻ thích check-in/ẩm thực, hoặc cặp đôi cần nhịp độ thư giãn thay vì "chạy sô".
 - Khi cần ước tính ngân sách tổng thể (vé máy bay/xe, lưu trú, ăn uống, vé tham quan, di chuyển nội vùng) để chốt kinh phí trước khi đặt dịch vụ.
 - Khi cần phương án dự phòng mùa mưa/nắng gắt và danh sách đồ đạc cần mang theo đặc thù vùng miền (biển đảo, núi cao, mùa đông...).
 
-## Workflow / Quy trình thực hiện
+## Quy trình thực hiện
 
 1. Gom Cụm Tuyến Địa lý & Phân bổ Khung giờ
 2. Thiết kế Phương án Dự phòng Thời tiết & Lưu ý Thực địa
@@ -22,42 +22,42 @@ Plan travel itineraries and trip cost budgets. Lập lịch trình và dự toá
 4. Lập Bảng Dự toán Chi phí & Checklist Hành lý
 5. Nguyên tắc Điều chỉnh Nhịp độ Theo Đối tượng Đoàn
 
-## Inside This Skill / Tài liệu bên trong
+## Tài liệu bên trong
 
-- [skills/ai-du-lich/SKILL.md](./skills/ai-du-lich/SKILL.md) - Operating manual, Smart Defaults, output blueprint, and validation checklist.
-- [skills/ai-du-lich/references/templates.md](./skills/ai-du-lich/references/templates.md) - Copy-ready English & Vietnamese templates and worked examples.
+- [skills/ai-du-lich/SKILL.md](./skills/ai-du-lich/SKILL.md) - Tài liệu hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và tiêu chuẩn kiểm tra.
+- [skills/ai-du-lich/references/templates.md](./skills/ai-du-lich/references/templates.md) - Biểu mẫu và ví dụ thực tế sẵn sàng áp dụng.
 
 ---
 
-## Installation / Cài đặt
+## Hướng dẫn cài đặt
 
 ```bash
 git clone https://github.com/vbc-official/ai-du-lich.git
 ```
 
-### Antigravity (Plugin)
-Copy `ai-du-lich/` into your plugins directory / Chép thư mục `ai-du-lich/` vào:
+### Antigravity (Dạng Plugin)
+Chép thư mục `ai-du-lich/` vào thư mục plugins:
 - **Windows:** `%USERPROFILE%\.gemini\config\plugins\ai-du-lich\`
 - **macOS / Linux:** `~/.gemini/config/plugins/ai-du-lich/`
 
-### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Standalone Skill)
-Copy `skills/ai-du-lich/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.agents/skills/` in your project.
+### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Dạng Skill độc lập)
+Chép thư mục `skills/ai-du-lich/` vào `~/.gemini/config/skills/`, `~/.claude/skills/`, hoặc `.agents/skills/` trong dự án của bạn.
 
 ---
 
-## Core Capabilities & Functional Overview / Chức năng Cốt lõi
+## Chức năng Cốt lõi
 
-1. **Structured AI Execution:** Loads the full operating manual in `skills/ai-du-lich/SKILL.md` and bilingual templates in `skills/ai-du-lich/references/templates.md`.
-2. **Input Schema Validation:** Validates required context fields (`goal`, `context`, `audience`, `outputFormat`) before execution.
+1. **Thực thi AI có cấu trúc:** Nạp toàn bộ quy trình vận hành trong `skills/ai-du-lich/SKILL.md` và biểu mẫu chuẩn tại `skills/ai-du-lich/references/templates.md`.
+2. **Kiểm tra dữ liệu đầu vào:** Xác thực các trường ngữ cảnh bắt buộc (`goal`, `context`, `audience`, `outputFormat`) trước khi thực thi.
 
-### Sample Prompts / Câu lệnh mẫu
+### Câu lệnh mẫu
 - *"Khi người dùng chuẩn bị đi du lịch tự túc (nội địa Việt Nam hoặc quốc tế) và cần lịch trình chi tiết theo số ngày có sẵn"*
 - *"Khi đi theo nhóm gia đình có trẻ nhỏ/người lớn tuổi, nhóm bạn trẻ thích check-in/ẩm thực, hoặc cặp đôi cần nhịp độ thư giãn thay vì "chạy sô""*
 - *"Khi cần ước tính ngân sách tổng thể (vé máy bay/xe, lưu trú, ăn uống, vé tham quan, di chuyển nội vùng) để chốt kinh phí trước khi đặt dịch vụ"*
 
 ---
 
-## License / Giấy phép
+## Giấy phép
 
-Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
-Published by [Vietnam Enterprise Community Development Co., Ltd. (VBC)](https://github.com/vbc-official).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Bản quyền (c) 2026 Công ty TNHH Phát triển Cộng đồng Doanh nghiệp Việt Nam (VBC).
+Xuất bản bởi [Công ty TNHH Phát triển Cộng đồng Doanh nghiệp Việt Nam (VBC)](https://github.com/vbc-official).

@@ -1,6 +1,6 @@
 {
   "name": "ai-du-lich",
-  "displayName": "AI Du Lịch - Plan travel itineraries and trip cost budgets | Lập lịch trình và dự toán chi phí chuyến đi",
+  "displayName": "AI Du Lịch - Lập lịch trình và dự toán chi phí chuyến đi",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-du-lich",
   "homepage": "https://github.com/vbc-official",
-  "description": "Plan travel itineraries and trip cost budgets. Lập lịch trình và dự toán chi phí chuyến đi. Target: Travelers / Khách du lịch.",
+  "description": "Lập lịch trình và dự toán chi phí chuyến đi. Đối tượng: Khách du lịch.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Khi người dùng chuẩn bị đi du lịch tự túc (nội địa Việt Nam hoặc quốc tế) và cần lịch trình chi tiết theo số ngày có sẵn",

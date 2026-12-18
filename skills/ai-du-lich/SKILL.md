@@ -1,23 +1,23 @@
 ---
 name: ai-du-lich
 description: >-
-  Use when applying AI Du Lịch: Lập lịch trình du lịch theo cụm tuyến tối ưu thời gian di chuyển (sáng/trưa/chiều/tối), kèm phương án dự phòng thời tiết, gợi ý đặc sản/điểm check-in địa phương, bảng dự toán chi phí chi tiết (có dự phòng 10%) và checklist hành lý.
+  Kích hoạt khi: Lập lịch trình du lịch theo cụm tuyến tối ưu thời gian di chuyển (sáng/trưa/chiều/tối), kèm phương án dự phòng thời tiết, gợi ý đặc sản/điểm check-in địa phương, bảng dự toán chi phí chi tiết (có dự phòng 10%) và checklist hành lý.
 ---
 
 # AI Du Lịch
 
-> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+> **Quy tắc ngôn ngữ:** Trả lời bằng tiếng Việt chuẩn mực, rõ ràng và phù hợp bối cảnh Việt Nam.
 
 Kỹ năng này giúp khách du lịch xây dựng lịch trình chuyến đi thông minh, thực tế và tiết kiệm sức: sắp xếp điểm đến theo **cụm tuyến địa lý** để không phải chạy vòng vèo, chia khung giờ **Sáng / Trưa / Chiều / Tối** hợp lý, chuẩn bị sẵn **phương án dự phòng thời tiết**, gợi ý món đặc sản chuẩn bản địa và lập **bảng dự toán chi phí + checklist hành lý** sát thực tế.
 
-## Khi nào kích hoạt (When to Use)
+## Khi nào sử dụng
 
 - Khi người dùng chuẩn bị đi du lịch tự túc (nội địa Việt Nam hoặc quốc tế) và cần lịch trình chi tiết theo số ngày có sẵn.
 - Khi đi theo nhóm gia đình có trẻ nhỏ/người lớn tuổi, nhóm bạn trẻ thích check-in/ẩm thực, hoặc cặp đôi cần nhịp độ thư giãn thay vì "chạy sô".
 - Khi cần ước tính ngân sách tổng thể (vé máy bay/xe, lưu trú, ăn uống, vé tham quan, di chuyển nội vùng) để chốt kinh phí trước khi đặt dịch vụ.
 - Khi cần phương án dự phòng mùa mưa/nắng gắt và danh sách đồ đạc cần mang theo đặc thù vùng miền (biển đảo, núi cao, mùa đông...).
 
-## Thông tin đầu vào & Khai thác ngữ cảnh (Inputs & Smart Defaults)
+## Thông tin đầu vào & Mặc định thông minh
 
 Thu thập 5 thông tin cơ bản; nếu người dùng chỉ nêu điểm đến và số ngày, áp dụng **Smart Defaults** và ghi rõ giả định ở đầu lịch trình:
 
@@ -27,7 +27,7 @@ Thu thập 5 thông tin cơ bản; nếu người dùng chỉ nêu điểm đế
 4. **Ngân sách dự kiến & Phân khúc lưu trú** *(Default: Tầm trung - khách sạn 3 sao hoặc homestay sạch đẹp trung tâm)*.
 5. **Thời điểm khởi hành & Sở thích ưu tiên** *(Default: Mùa hiện tại/gần nhất; cân bằng giữa ngắm cảnh, check-in và ẩm thực địa phương)*.
 
-## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
+## Quy trình thực hiện chuẩn
 
 ### Bước 1: Gom Cụm Tuyến Địa lý & Phân bổ Khung giờ
 - Chia bản đồ điểm đến thành các **cụm tuyến cùng hướng** (ví dụ: cụm Bắc đảo, cụm Nam đảo; hoặc cụm Trung tâm, cụm Ngoại ô Tây/Đông) để mỗi ngày chỉ đi một trục đường, giảm tối đa thời gian kẹt xe/di chuyển.
@@ -64,7 +64,7 @@ Thu thập 5 thông tin cơ bản; nếu người dùng chỉ nêu điểm đế
 | **Cặp đôi / Nghỉ dưỡng** | Thư giãn (1 điểm chính/ngày) | Ưu tiên resort/homestay có cảnh quan, bữa tối lãng mạn, spa hoặc trải nghiệm bản địa nhẹ nhàng |
 | **Đi công tác kết hợp (Bleisure)** | Linh hoạt buổi tối & 1 ngày cuối | Gom toàn bộ điểm tham quan gần trung tâm hoặc bán kính < 30 phút di chuyển |
 
-## Cấu trúc đầu ra (Output Deliverable Blueprint)
+## Cấu trúc đầu ra
 
 Trình bày gọn gàng, dễ lưu vào điện thoại để mang theo khi đi:
 
@@ -81,7 +81,7 @@ Trình bày gọn gàng, dễ lưu vào điện thoại để mang theo khi đi:
 - **Quản lý ngân sách tại điểm đến:** Tách riêng khoản tiền mặt lẻ cho ăn vặt/gửi xe/vé nhỏ và giữ quỹ dự phòng 10% trong tài khoản riêng để không bị thâm hụt cuối chuyến.
 - **Lưu bản đồ ngoại tuyến:** Tải sẵn Google Maps offline khu vực sắp đến nếu lịch trình có tuyến đèo núi, đảo xa hoặc vùng sóng yếu.
 
-## Tiêu chuẩn chất lượng & Kiểm chứng (Validation Checklist)
+## Tiêu chuẩn chất lượng & Kiểm chứng
 
 Trước khi hoàn tất, đối chiếu mẫu chuẩn tại [references/templates.md](./references/templates.md) và kiểm tra:
 
