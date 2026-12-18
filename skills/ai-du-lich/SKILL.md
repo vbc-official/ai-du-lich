@@ -1,14 +1,7 @@
 ---
 name: ai-du-lich
-description: Lập lịch trình du lịch theo cụm tuyến tối ưu thời gian di chuyển (sáng/trưa/chiều/tối), kèm phương án dự phòng thời tiết, gợi ý đặc sản/điểm check-in địa phương, bảng dự toán chi phí chi tiết (có dự phòng 10%) và checklist hành lý.
-metadata:
-  code: AI-34
-  title: "AI Du Lịch"
-  group: "Việt Nam"
-  priority: null
-  target_users: "Khách du lịch"
-  menu_categories: ["Lifestyle", "Made for Vietnam"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Du Lịch: Lập lịch trình du lịch theo cụm tuyến tối ưu thời gian di chuyển (sáng/trưa/chiều/tối), kèm phương án dự phòng thời tiết, gợi ý đặc sản/điểm check-in địa phương, bảng dự toán chi phí chi tiết (có dự phòng 10%) và checklist hành lý.
 ---
 
 # AI Du Lịch
